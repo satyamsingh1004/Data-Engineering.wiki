@@ -21,6 +21,15 @@ If you run the code multiple times with the same input, the output should be the
 ## No side effects
 A function should not affect any external data (variable or other) besides its output.
 
+## Factory pattern
+* Use a factory pattern when multiple pipelines follow a similar pattern. 
+* A factory will be responsible for creating the appropriate object
+
+## Singleton pattern
+* Use a singleton pattern when your program should only have one object of a class for the entirety of its run.
+* The singleton pattern is commonly used in database connections, logs, etc. 
+
+
 
 
 
