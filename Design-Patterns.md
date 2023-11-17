@@ -11,6 +11,14 @@ The idea behind a self-healing pipeline is that the next pipeline run will “ca
 # Disconnected data pipelines
 * Disconnected data pipelines depend on sinks of other data pipelines.
 
+# Functional design
+## Atomicity
+A function should only do one task.
+
+## Idempotency
+If you run the code multiple times with the same input, the output should be the same. In the case of storing the output in an external data store, the output should not be duplicated.
+
+
 
 
 # Other
