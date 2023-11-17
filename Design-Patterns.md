@@ -38,5 +38,4 @@ In general, [Singleton is considered anti pattern](https://stackoverflow.com/que
 # Other
 * Are you pulling data from a production table? Make sure you are pulling from a replica database
 * Python functions can accept inputs and produce outputs which are functions themselves (aka higher order functions). 
-
-
+* Dataclasses are designed to store data as objects of the data class.
