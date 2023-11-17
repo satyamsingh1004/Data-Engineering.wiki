@@ -1,6 +1,9 @@
 # Source Replayability
 * One can create a replayable source from a non-replayable source by dumping the incoming data into a raw/loading/base area.
 
+# Idempotent
+* Idempotency in data pipelines means that one can run a data pipeline multiple times with the same input, and the output will not change. Running a data pipeline numerous times with the same inputs will not create any duplicates or schema changes.
+
 # Other
 * Are you pulling data from a production table? Make sure you are pulling from a replica database
 
