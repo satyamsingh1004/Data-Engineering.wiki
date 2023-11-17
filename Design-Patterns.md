@@ -18,6 +18,9 @@ A function should only do one task.
 ## Idempotency
 If you run the code multiple times with the same input, the output should be the same. In the case of storing the output in an external data store, the output should not be duplicated.
 
+## No side effects
+A function should not affect any external data (variable or other) besides its output.
+
 
 
 
