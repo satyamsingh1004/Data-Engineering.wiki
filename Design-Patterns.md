@@ -9,6 +9,7 @@
 The idea behind a self-healing pipeline is that the next pipeline run will “catch up” all the unprocessed data when an error occurs during a run.
 
 # Disconnected data pipelines
+* Disconnected data pipelines depend on sinks of other data pipelines.
 
 
 
