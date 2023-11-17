@@ -28,6 +28,8 @@ A function should not affect any external data (variable or other) besides its o
 ## Singleton pattern
 * Use a singleton pattern when your program should only have one object of a class for the entirety of its run.
 * The singleton pattern is commonly used in database connections, logs, etc. 
+* 
+In general, [Singleton is considered anti pattern](https://stackoverflow.com/questions/12755539/why-is-singleton-considered-an-anti-pattern)
 
 
 
