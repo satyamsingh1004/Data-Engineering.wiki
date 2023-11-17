@@ -8,6 +8,9 @@
 * Self-healing
 The idea behind a self-healing pipeline is that the next pipeline run will “catch up” all the unprocessed data when an error occurs during a run.
 
+# Disconnected data pipelines
+
+
 
 # Other
 * Are you pulling data from a production table? Make sure you are pulling from a replica database
