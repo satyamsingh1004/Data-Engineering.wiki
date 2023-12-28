@@ -1,6 +1,11 @@
 # write-audit-publish pattern
 This one is critical for data quality. This pattern treats publishing to production as a contract. Write to a staging table, run your quality checks, if they pass, move the data from staging to production.
 
+* It works in three stages:
+  * writing data to a non-production environment,
+  * auditing this data to identify and rectify quality issues
+  * publishing data to production.
+
 # Source Replayability
 * One can create a replayable source from a non-replayable source by dumping the incoming data into a raw/loading/base area.
 
