@@ -1,2 +1,2 @@
 # Test Cases
-* Source Table having duplicate rows (esp. on merge, join key)
+* Source data having duplicate rows on keys (esp. on merge, join key)
