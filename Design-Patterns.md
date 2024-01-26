@@ -4,6 +4,8 @@
 # Idempotent
 * Idempotency in data pipelines means that one can run a data pipeline multiple times with the same input, and the output will not change. Running a data pipeline numerous times with the same inputs will not create any duplicates or schema changes.
 * For idempotency to work, we need replayable sources and an overwritable sink
+* A common way to make your data pipeline idempotent is to use the delete-write pattern. Be very careful to only delete data that the data pipeline will re-create. Most libraries and frameworks offer an overwrite option (e.g. Spark overwrite) which is safer than deleting and writing.
+* An idempotent pipeline will save you a lot of trouble when you have to rerun the data pipelines due to backfilling, failed runs, or other errors.
 
 * Self-healing
 The idea behind a self-healing pipeline is that the next pipeline run will “catch up” all the unprocessed data when an error occurs during a run.
