@@ -1,11 +1,3 @@
-# write-audit-publish pattern
-This one is critical for data quality. This pattern treats publishing to production as a contract. Write to a staging table, run your quality checks, if they pass, move the data from staging to production.
-
-* It works in three stages:
-  * writing data to a non-production environment,
-  * auditing this data to identify and rectify quality issues
-  * publishing data to production.
-
 # Source Replayability
 * One can create a replayable source from a non-replayable source by dumping the incoming data into a raw/loading/base area.
 
@@ -15,6 +7,21 @@ This one is critical for data quality. This pattern treats publishing to product
 
 * Self-healing
 The idea behind a self-healing pipeline is that the next pipeline run will “catch up” all the unprocessed data when an error occurs during a run.
+
+# Testing
+* Abstracting away data transformation code from data access code is key to ensuring unit tests can be written against data transformation logic. 
+  Ensure data transformation code is testable
+
+
+
+# write-audit-publish pattern
+This one is critical for data quality. This pattern treats publishing to production as a contract. Write to a staging table, run your quality checks, if they pass, move the data from staging to production.
+
+* It works in three stages:
+  * writing data to a non-production environment,
+  * auditing this data to identify and rectify quality issues
+  * publishing data to production.
+
 
 # Disconnected data pipelines
 * Disconnected data pipelines depend on sinks of other data pipelines.
