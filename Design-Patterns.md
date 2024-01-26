@@ -14,7 +14,8 @@ The idea behind a self-healing pipeline is that the next pipeline run will “ca
 * Abstracting away data transformation code from data access code is key to ensuring unit tests can be written against data transformation logic. 
   Ensure data transformation code is testable
 
-
+3 Other
+* Surface all parameters and use configuration files/environment variables to change pipeline behavior vs updating the code.
 
 # write-audit-publish pattern
 This one is critical for data quality. This pattern treats publishing to production as a contract. Write to a staging table, run your quality checks, if they pass, move the data from staging to production.
