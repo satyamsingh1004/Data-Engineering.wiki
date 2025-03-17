@@ -8,3 +8,7 @@
   This is a domain conflict. You need to resolve it to have consistent data in your target system.
 * dealing with missing elements
 * parsing into standard formats
+
+### Presentation Area
+* dimensional modeling is the most viable technique for delivering data to DW/BI users.
+* it must contain detailed, atomic data. 
