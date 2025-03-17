@@ -11,4 +11,4 @@
 
 ### Presentation Area
 * dimensional modeling is the most viable technique for delivering data to DW/BI users.
-* it must contain detailed, atomic data. 
+* it must contain detailed, atomic data. the presentation area also may contain performance-enhancing aggregated data
