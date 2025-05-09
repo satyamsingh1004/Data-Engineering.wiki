@@ -9,3 +9,8 @@
 3. **Metadata Manager**  
    The metadata manager acts as the brain of the framework, orchestrating the ETL process based on the information stored in the 
    repository. It dynamically generates ETL jobs, mappings, and transformations, adapting to changes in metadata and business requirements.
+
+ Design ETL Framework:
+* Modular Components: Develop reusable components or modules for common ETL tasks (e.g., data extraction, transformation, loading, error handling).
+* 
+
