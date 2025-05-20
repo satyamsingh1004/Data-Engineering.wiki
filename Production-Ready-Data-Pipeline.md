@@ -2,6 +2,7 @@ The production pipeline must have following features
 * support for backfilling
 * idempotent
 * unit tests and data quality checks
+* Monitoring & Logging
 
 
 * A few common approaches to avoid duplicate data:
